@@ -80,6 +80,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(renovate): ignore bot and owner commits [f146b32](https://github.com/homelab-alpha/adguard-home/commit/f146b320e2d735e46332e7a1a5ee99486e6d1bf9) by [@homelab-alpha](https://github.com/homelab-alpha)
 - ci(release): tag version commit, fix mentions [b19ea91](https://github.com/homelab-alpha/adguard-home/commit/b19ea91ca9d7587f3571eabc9413d28689d90de0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs(policy): fix timeout-minutes indentation [512ac6c](https://github.com/homelab-alpha/adguard-home/commit/512ac6cedf62538b9af075aa019ebc5a63d4ce68) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: record the Kairos card checks [5cb016c](https://github.com/homelab-alpha/adguard-home/commit/5cb016c5decce2c6acb346545063ffd56a139608) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -98,6 +99,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(workflow): do not draft Renovate PRs [3b34729](https://github.com/homelab-alpha/adguard-home/commit/3b3472971a0e90f51297e55715273a9715b7b946) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): remove invalid security rule that disabled grouping [1a700d4](https://github.com/homelab-alpha/adguard-home/commit/1a700d4091723a5b65d74134847664ac299c1fd0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): label all updates in a group [3961098](https://github.com/homelab-alpha/adguard-home/commit/3961098d9290bdf5047d039468c7901f2863cb51) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(deps): sync the lockfile with glob 15 [19fe7fc](https://github.com/homelab-alpha/adguard-home/commit/19fe7fcd905551cb619498287a01b6efa5874900) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

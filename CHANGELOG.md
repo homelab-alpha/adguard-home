@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(workflows): add bekende malafide handelspartijen update workflow [5bbb89b](https://github.com/homelab-alpha/adguard-home/commit/5bbb89b2163f51026de11e6170a2c01ae81d8080) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(metadata): synchronize version with AdGuard Home main version [1f36d2a](https://github.com/homelab-alpha/adguard-home/commit/1f36d2ae52f68523ca3d85dc93f136b1df397bce) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(github): add accessibility checks [f5fcf42](https://github.com/homelab-alpha/adguard-home/commit/f5fcf422334cfa65c7287aad99d69243a53ebc52) by [@homelab-alpha](https://github.com/homelab-alpha)
+- feat(ci): add yearly copyright year update [ba90fc2](https://github.com/homelab-alpha/adguard-home/commit/ba90fc2db50b48c8399714698e05915bb376b3ea) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Changed
 

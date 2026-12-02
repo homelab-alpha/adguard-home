@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-01T14:01:14+01:00
+! Last modified: 2026-12-02T14:22:41+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -597,6 +597,7 @@
 ||couponcabin-nl.com^
 ||couvinchauffage.com^
 ||covere.nl^
+||cozyaviro.com^
 ||cozycarriers.com^
 ||cozy-life.nl^
 ||crandado.com^
@@ -652,6 +653,7 @@
 ||dealwizard-shop.com^
 ||dealzoekers.com^
 ||dealzwebsearch.com^
+||debijenkorf-outlet.com^
 ||debijenkorfsale.com^
 ||deblendverkoop.com^
 ||debruijnamsterdam.nl^
@@ -1343,6 +1345,7 @@
 ||holzdestock.com^
 ||holzmullerfirewood-shop.com^
 ||holzpellet-energi.com^
+||homanovao.com^
 ||home-artikelen.nl^
 ||homedane.com^
 ||home-deals.nl^
@@ -2148,6 +2151,7 @@
 ||neo-electro.com^
 ||neomartshop.com^
 ||neptuneselectronics.com^
+||nestlumina.com^
 ||netdiscountmarket.com^
 ||nethelia.nl^
 ||netherlands-template.shop^
@@ -2917,6 +2921,7 @@
 ||surround-sound.nl^
 ||sushibreakhoofddorp.nl^
 ||suspiciousantwerp-eu.top^
+||suspiciousantwerp-outlets.com^
 ||suvene.nl^
 ||svvwebshop.nl^
 ||swastorecs.shop^
@@ -2931,6 +2936,7 @@
 ||tailortrade.nl^
 ||takedeal.nl^
 ||tamaro-nl.com^
+||tanorivla.com^
 ||tarno.nl^
 ||taroli.nl^
 ||tasnederland.com^
@@ -3361,6 +3367,7 @@
 ||warenoutlet.nl^
 ||warmidam.nl^
 ||warmte24.nl^
+||warmtewereld.com^
 ||warmworden.com^
 ||washmachine.nl^
 ||wasmiddelenstore.com^

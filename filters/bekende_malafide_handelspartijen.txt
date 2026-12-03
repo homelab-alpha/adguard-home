@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-02T14:22:41+01:00
+! Last modified: 2026-12-03T18:39:29+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -1475,6 +1475,7 @@
 ||javante-shop.com^
 ||jaylina-fashion.nl^
 ||jdairforce.nl^
+||jdnbjlgk.shop^
 ||jdsportofficieel.nl^
 ||jdsportsofficieel.nl^
 ||jeans-winkel.com^
@@ -1776,6 +1777,7 @@
 ||littlenestbaby.com^
 ||livaro-amsterdam.com^
 ||livaro-amsterdam.nl^
+||livavito.com^
 ||livido.nl^
 ||living27.nl^
 ||lizelshop.myshopify.com^

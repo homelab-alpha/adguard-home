@@ -83,6 +83,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ci(release): tag version commit, fix mentions [b19ea91](https://github.com/homelab-alpha/adguard-home/commit/b19ea91ca9d7587f3571eabc9413d28689d90de0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs(policy): fix timeout-minutes indentation [512ac6c](https://github.com/homelab-alpha/adguard-home/commit/512ac6cedf62538b9af075aa019ebc5a63d4ce68) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs: record the Kairos card checks [5cb016c](https://github.com/homelab-alpha/adguard-home/commit/5cb016c5decce2c6acb346545063ffd56a139608) by [@homelab-alpha](https://github.com/homelab-alpha)
+- chore: sync code comments from blueprint [16cb3cf](https://github.com/homelab-alpha/adguard-home/commit/16cb3cfc8265241be5ce96b90b777c6c6cc8cdf3) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 

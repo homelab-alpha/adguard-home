@@ -63,7 +63,9 @@ phishing and fraud, malicious IP addresses, whole groups of domains, and
 allowlists for services that must keep working.
 
 The list of known fraudulent trading parties is updated automatically on a
-schedule by the `bekende_malafide_handelspartijen.yml` workflow.
+schedule by the `bekende_malafide_handelspartijen.yml` workflow. The
+`! Version:` header of every filter list follows the latest release of AdGuard
+Home through the `update_filter_version.yml` workflow.
 
 More documentation is on the
 [Homelab-Alpha documentation site](https://homelab-alpha.nl/adguard-home/).
@@ -235,7 +237,8 @@ adguard-home/
 │   │   ├── stale_issues_and_pull_requests.yml    # Stale issue management
 │   │   ├── sync_labels.yml                       # Label synchronization
 │   │   ├── unreproducible_issues.yml             # Unreproducible issue management
-│   │   └── update_changelog.yml                  # Changelog entry for merged pull requests
+│   │   ├── update_changelog.yml                  # Changelog entry for merged pull requests
+│   │   └── update_filter_version.yml             # Keeps the filter list version equal to AdGuard Home
 │   ├── CODEOWNERS                                # Code ownership definitions
 │   ├── labels.yml                                # Repository label definitions
 │   ├── pull_request_template.md                  # Pull request template

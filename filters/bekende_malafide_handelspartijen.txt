@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-05T09:33:08+01:00
+! Last modified: 2026-12-07T22:10:54+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -212,6 +212,7 @@
 ||ashley-miller.net^
 ||asicsoutletnederland.com^
 ||aslan-meubels.nl^
+||asngrond-denhaag.com^
 ||as-ono.nl^
 ||asshoenederlands.com^
 ||asuslaptops.info^
@@ -1202,6 +1203,7 @@
 ||gla-containers.nl^
 ||glamou.nl^
 ||global-sneaker.shop^
+||glow-house.nl^
 ||glowstudios.nl^
 ||glucksladen.store^
 ||godealdagen.com^
@@ -1516,6 +1518,7 @@
 ||junafit.nl^
 ||junglegenie.nl^
 ||juni-bbqdeal.nl^
+||junohoek.com^
 ||justdance-events.nl^
 ||justelektronics.nl^
 ||jysk-voordeel.com^
@@ -1921,6 +1924,7 @@
 ||masker24.nl^
 ||mastshowda.com^
 ||mathijnshop.com^
+||maviflora.com^
 ||mavlino.store^
 ||mavonda.com^
 ||maxikleding.nl^
@@ -2296,6 +2300,7 @@
 ||outlet-bijenkorf.nl^
 ||outletdebijenkorf.nl^
 ||outlet-designer.nl^
+||outlet-express.com^
 ||outlet-gigant.com^
 ||outletmcarthur.com^
 ||outletsamsterdam.nl^
@@ -3333,6 +3338,7 @@
 ||voleur.nl^
 ||voliva.nl^
 ||volona.store^
+||voltbikesz.com^
 ||voltwinkel.com^
 ||vomilas.com^
 ||vondistore.nl^

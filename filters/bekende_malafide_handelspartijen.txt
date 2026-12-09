@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-09T02:31:42+01:00
+! Last modified: 2026-12-09T23:55:51+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -2296,6 +2296,7 @@
 ||oronenl.com^
 ||orthopedies.nl^
 ||orthopedischezorg.nl^
+||osebdntu.shop^
 ||oteno.nl^
 ||outfitsboutique.com^
 ||outlet-batavia.com^

@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-08T15:39:06+01:00
+! Last modified: 2026-12-09T02:31:42+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -1358,6 +1358,7 @@
 ||home-spice.online^
 ||home-spice.shop^
 ||home-spice.store^
+||homevibre.com^
 ||home-well.nl^
 ||home-well.online^
 ||home-well.shop^
@@ -2867,6 +2868,7 @@
 ||starona.nl^
 ||startekbv.com^
 ||steazy-shop.nl^
+||stedenhout.com^
 ||stellastore.nl^
 ||sternchassis.com^
 ||stijlmode.com^

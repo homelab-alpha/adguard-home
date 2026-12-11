@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-09T23:55:51+01:00
+! Last modified: 2026-12-11T08:51:43+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -1374,6 +1374,7 @@
 ||houtmanhaardhouts.nl^
 ||houtmans.com^
 ||houtmarkten.com^
+||hout-op-maat.com^
 ||houtpallet.com^
 ||houtparket.com^
 ||houtpelletsbrandhout.nl^
@@ -1435,6 +1436,7 @@
 ||icon-nl.com^
 ||idealco-nl.com^
 ||idealmatten.nl^
+||ietsfrans.nl^
 ||ifachauffage.com^
 ||ifirim.com^
 ||igida.eu^
@@ -2234,6 +2236,7 @@
 ||novensa-nl.com^
 ||nowaflex.nl^
 ||npuia.com^
+||nrwpellet.nl^
 ||nseisoy.com^
 ||ntaior.com^
 ||ntmverkoop.nl^

@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-12T01:58:35+01:00
+! Last modified: 2026-12-15T05:14:47+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -1226,6 +1226,7 @@
 ||gorgeousyouth.nl^
 ||gotivica.com^
 ||govertona.com^
+||graff-pelletbriket.com^
 ||grand20designs.be^
 ||grandeur20designs.com^
 ||grandeur-designs.nl^
@@ -1733,6 +1734,7 @@
 ||letfatburnin.store^
 ||levilles.com^
 ||lexosaa.nl^
+||leydan.nl^
 ||licane.com^
 ||licentiedeals.com^
 ||lidfitnesseu.com^
@@ -3191,6 +3193,7 @@
 ||vanharen-co.com^
 ||vanharennlonline.com^
 ||vanharenonlinenl.com^
+||vanhavenmeubels.com^
 ||vanheemstramode.com^
 ||vanheerlenmode.nl^
 ||vanhofman.nl^

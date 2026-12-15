@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(ci): add yearly copyright year update [ba90fc2](https://github.com/homelab-alpha/adguard-home/commit/ba90fc2db50b48c8399714698e05915bb376b3ea) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(release): add hotfix, coldfix and breaking [dece90b](https://github.com/homelab-alpha/adguard-home/commit/dece90b1feb3ebf46da322a657215cd6263e63cf) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(workflows): add filter version update [7d2fe30](https://github.com/homelab-alpha/adguard-home/commit/7d2fe30e9a7459470a68b45e03f8fa9afaf875ce) by [@homelab-alpha](https://github.com/homelab-alpha)
+- feat(release): post the announcement as a form [2738b89](https://github.com/homelab-alpha/adguard-home/commit/2738b896f524eee86693182159120858abcbcdaf) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Changed
 

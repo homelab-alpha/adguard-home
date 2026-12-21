@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-18T15:30:12+01:00
+! Last modified: 2026-12-21T18:24:43+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -67,6 +67,7 @@
 ||aanbiedingmagazijn.nl^
 ||aanbieding-vandaag.com^
 ||aanbod-vandaag.com^
+||aanhangwagen-dispack.com^
 ||aardig-winkel.com^
 ||abbotfreestylelibre.nl^
 ||ab-brandhout.com^
@@ -554,6 +555,9 @@
 ||classypatta.nl^
 ||cleaningmachineshop.com^
 ||clearanceroster.com^
+||clickeez.be^
+||clickeezkeyboard.nl^
+||clickeeztoetsenbord.nl^
 ||clockeanl.com^
 ||cloverdtrade.com^
 ||clyroclothing.com^
@@ -758,6 +762,7 @@
 ||digitalaanbieding.com^
 ||digitalm.shop^
 ||digitplaza.nl^
+||dijkbrug24.nl^
 ||dijkemaschoenen.nl^
 ||dijkmanhaardhout.com^
 ||dijkstramodehuis.com^
@@ -3053,6 +3058,7 @@
 ||tieleman-zoetermeer.nl^
 ||tiletrendsnow.com^
 ||tishahome.com^
+||toiletplank.com^
 ||toiletrybagssale.com^
 ||tombakkers.com^
 ||tommyhilfigernl.pw^
@@ -3114,6 +3120,7 @@
 ||trivibes.top^
 ||trophaxbrand.com^
 ||trophaxbrande.com^
+||trustcart.nl^
 ||trustiys.com^
 ||tt-gynmastics.nl^
 ||tuinen-kamp.com^
@@ -3230,6 +3237,7 @@
 ||vanveldensneakers.com^
 ||vanvelzensneakers.nl^
 ||van-vlietmode.nl^
+||vanwaeshout.com^
 ||vanwesten-mode.nl^
 ||vanwillems.com^
 ||vanzetten-amsterdam.com^

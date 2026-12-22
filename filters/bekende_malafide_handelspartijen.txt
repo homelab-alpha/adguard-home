@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-22T11:28:58+01:00
+! Last modified: 2026-12-22T16:25:14+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -763,6 +763,7 @@
 ||digitalm.shop^
 ||digitplaza.nl^
 ||dijkbrug24.nl^
+||dijkbrug.nl^
 ||dijkemaschoenen.nl^
 ||dijkmanhaardhout.com^
 ||dijkstramodehuis.com^
@@ -2184,6 +2185,7 @@
 ||netwerkplanet.com^
 ||netwerkplanet.nl^
 ||next-bricks.com^
+||next-markt.com^
 ||n-game.eu^
 ||n-game.info^
 ||nicado.nl^
@@ -2889,6 +2891,7 @@
 ||startekbv.com^
 ||steazy-shop.nl^
 ||stedenhout.com^
+||stedenhout.store^
 ||stellastore.nl^
 ||sternchassis.com^
 ||stijlmode.com^

@@ -133,8 +133,9 @@ The allowlists (`whitelist.txt` and `microsoft_whitelist.txt`) go in
 
 ## Development
 
-Set up the dev tooling on any computer. It needs Node.js 24 (see `engines` in
-`package.json`):
+Set up the dev tooling on any computer. It needs Node.js 26 (see `engines` in
+`package.json`); on Linux, the official binaries also need libatomic, which some
+distributions install separately:
 
 ```bash
 git clone https://github.com/homelab-alpha/adguard-home.git

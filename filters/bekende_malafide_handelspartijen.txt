@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-22T16:25:14+01:00
+! Last modified: 2026-12-23T16:21:05+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -2165,6 +2165,7 @@
 ||navis-mode.com^
 ||navonturen.nl^
 ||neatic.nl^
+||neddohpn.shop^
 ||nederix.eu^
 ||nederlandaanbieding.com^
 ||nederlandsedrugsmarkt.com^
@@ -2396,6 +2397,7 @@
 ||pirri.blog^
 ||pizzeriaefes-groenlo.nl^
 ||pkaianselam.com^
+||planet-plaza.com^
 ||plantdak-landbouw.com^
 ||plantenkoning.nl^
 ||plantplezier.com^
@@ -3000,6 +3002,7 @@
 ||techpuls-vector.com^
 ||techsello.com^
 ||techstopnl.org^
+||techvalen.com^
 ||tecno-x.de^
 ||tedbakernederland.co.nl^
 ||tedbakernederlandwinkel.com^
@@ -3409,6 +3412,7 @@
 ||wantrys.com^
 ||warenoutlet.nl^
 ||warmidam.nl^
+||warmlinde.shop^
 ||warmte24.nl^
 ||warmtewereld.com^
 ||warmworden.com^

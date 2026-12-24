@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a DNS whitelist that allows authorized domain names.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-22T11:28:58+01:00
+! Last modified: 2026-12-24T08:30:00+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -14,14 +14,14 @@
 ! Expires: 90 days (update frequency)
 !
 !
-@@/blogger/
 @@||amazon.com^$client='Amazon Kindle Paperwhite 12th Gen'
 @@||bitwarden.com^
+@@||blogger.com^
 @@||consent.google.com^
 @@||consent.youtube.com^
 @@||crontab.guru^
 @@||feed.itsfoss.com^
-@@||local
+@@||local^
 @@||localhost^
 @@||mariadb.com^
 @@||mariadb.org^

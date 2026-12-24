@@ -107,6 +107,10 @@ More documentation is on the
 `cookies.txt` and `dns_type.txt` contain only a header and no rules at the
 moment.
 
+`cosmetic.txt` is for a browser extension that supports AdGuard filter rules. It
+hides page elements and blocks URL paths, which a DNS server such as AdGuard
+Home cannot do.
+
 ## Project Status
 
 > [!NOTE]

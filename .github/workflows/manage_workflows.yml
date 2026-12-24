@@ -106,6 +106,10 @@ on:
         description: "🛡️ Update Bekende Malafide Handelspartijen"
         type: boolean
         default: false
+      update_filter_version:
+        description: "🔖 Update Filter Version: the version header of the filter lists"
+        type: boolean
+        default: false
       dry_run:
         description: "Simulation (do not change any workflow)"
         type: boolean

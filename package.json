@@ -2,7 +2,7 @@
   "name": "adguard-home",
   "version": "0.1.0",
   "private": true,
-  "description": "Custom filters and configuration for AdGuard Home to block ads and trackers.",
+  "description": "Filter lists for AdGuard Home to block ads, trackers, phishing, and fraudulent websites.",
   "license": "CC-BY-NC-SA-4.0",
   "repository": {
     "type": "git",

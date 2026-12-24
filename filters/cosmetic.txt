@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list that hide ads, sponsored content, and other unwanted page elements.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-22T11:28:58+01:00
+! Last modified: 2026-12-24T08:30:00+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -13,6 +13,9 @@
 ! Expires: 90 days (update frequency)
 !
 !
+||iculture.*/consent^
+||temptation.destentor.*/temptation^
+||tweakers.net/x/build/privacyGate^
 ||youtube.com^$removeparam=/^(themeRefresh|experimental|captions)=/
 9to5linux.com##[id^="block-2"]
 9to5linux.com##[id^="text-22"]

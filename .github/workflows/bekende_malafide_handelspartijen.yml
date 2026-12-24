@@ -28,9 +28,8 @@ on:
         default: false
         type: boolean
 
-permissions:
-  contents: write
-  pull-requests: write
+# No permission for the workflow as a whole. Each job asks for what it needs.
+permissions: {}
 
 concurrency:
   group: bekende-malafide-handelspartijen-${{ github.repository || github.run_id }}
@@ -39,8 +38,12 @@ concurrency:
 jobs:
   update:
     name: 🛡️ Update filter list
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
+
+    permissions:
+      contents: write # Create the update branch and commit the changed filter list.
+      pull-requests: write # Open or update the pull request and request a review.
 
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

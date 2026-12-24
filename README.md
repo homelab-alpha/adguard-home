@@ -104,8 +104,16 @@ More documentation is on the
 | `whitelist.txt`                        | Whitelist                        | a DNS whitelist that allows authorized domain names                                                                                        |
 | `wildcard.txt`                         | Wildcard                         | a list that blocks Wildcard DNS records                                                                                                    |
 
+The lists are a mix of own rules and rules from lists that others compiled. For
+example, the entries in `bekende_malafide_handelspartijen.txt` come from the
+Dutch National Police.
+
 `cookies.txt` and `dns_type.txt` contain only a header and no rules at the
 moment.
+
+`cosmetic.txt` is for a browser extension that supports AdGuard filter rules. It
+hides page elements and blocks URL paths, which a DNS server such as AdGuard
+Home cannot do.
 
 ## Project Status
 
@@ -125,15 +133,15 @@ A running AdGuard Home instance.
 ### Installation
 
 Add a list in the AdGuard Home web interface. For a blocklist, open
-**Filters** > **DNS blocklists** > **Add blocklist** > **Add a custom list**.
-Use the raw URL of the list:
+**Filters** > **Blocklists** > **Add blocklist** > **Add manually**. Use the raw
+URL of the list:
 
 ```text
 https://raw.githubusercontent.com/homelab-alpha/adguard-home/main/filters/<file>
 ```
 
 The allowlists (`whitelist.txt` and `microsoft_whitelist.txt`) go in
-**Filters** > **DNS allowlists**.
+**Filters** > **Allowlists**.
 
 ## Development
 

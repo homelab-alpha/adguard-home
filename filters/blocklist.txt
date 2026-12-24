@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters and specifically simplified to be more compatible with ad blocking at the DNS level.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-22T11:28:58+01:00
+! Last modified: 2026-12-24T08:30:00+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -18,7 +18,6 @@
 ||advertising-cdn.dpgmedia.*^
 ||cdn-ster-nl.akamaized.net^
 ||diag.meethue.com^
-||iculture.*/consent^
 ||mychannels.video^
 ||myprivacy-static.dpgmedia.*^
 ||optoutadvertising.com^
@@ -28,10 +27,8 @@
 ||smartocto.com^
 ||sp.dpgmedia.*^
 ||t.destentor.*^
-||temptation.destentor.*/temptation^
 ||tentacles.smartocto.com^
 ||ter-jrnl-eu.vidaahub.com^
-||tweakers.net/x/build/privacyGate^
 !
 ! Axios npm Supply Chain Attack C2 Communication IPs
 ||sfrclak.com^

@@ -74,8 +74,9 @@ More documentation is on the
 
 - **19 filter lists** in `filters/`, each with a title and description in its
   header.
-- **Automatic update** — The Dutch list of known fraudulent trading parties is
-  refreshed several times a day.
+- **Automatic update** — A workflow checks the source of the Dutch list of known
+  fraudulent trading parties every 8 hours and opens a pull request when there
+  are changes.
 - **Allowlists** — Allowlists for authorized domain names, including the
   Microsoft services.
 
@@ -102,6 +103,9 @@ More documentation is on the
 | `tlds.txt`                             | TLDs                             | a list that blocks Top Level Domains                                                                                                       |
 | `whitelist.txt`                        | Whitelist                        | a DNS whitelist that allows authorized domain names                                                                                        |
 | `wildcard.txt`                         | Wildcard                         | a list that blocks Wildcard DNS records                                                                                                    |
+
+`cookies.txt` and `dns_type.txt` contain only a header and no rules at the
+moment.
 
 ## Project Status
 
@@ -203,7 +207,8 @@ adguard-home/
 │   │   ├── .powershell-psscriptanalyzer.psd1     # PowerShell static analysis rules
 │   │   ├── .textlintrc                           # Text/grammar linting configuration
 │   │   ├── .yaml-lint.yml                        # YAML linting rules
-│   │   └── actionlint.yml                        # GitHub Actions workflow linting rules
+│   │   ├── actionlint.yml                        # GitHub Actions workflow linting rules
+│   │   └── zizmor.yml                            # GitHub Actions workflow security rules
 │   ├── policies/                                 # Internal policies and documentation
 │   │   ├── ai_contribution_policy.md             # AI contribution policy (ENG-AI-001)
 │   │   ├── github_actions.md                     # Workflow standards (ENG-CI-001)
@@ -231,6 +236,7 @@ adguard-home/
 │   │   ├── issues.yml                            # Issue automation
 │   │   ├── lint_pull_request.yml                 # npm linting for pull requests
 │   │   ├── lint_repository.yml                   # Super Linter
+│   │   ├── manage_workflows.yml                  # Switches other workflows on or off
 │   │   ├── merge_conflicts.yml                   # Merge conflict detection
 │   │   ├── milestone_manager.yml                 # Milestone automation
 │   │   ├── pull_request.yml                      # Pull request automation
@@ -299,26 +305,29 @@ on push, pull request, and scheduled triggers.
 
 ### Workflows
 
-| Workflow                             | Trigger                      | Purpose                                                       |
-| :----------------------------------- | :--------------------------- | :------------------------------------------------------------ |
-| `badges.yml`                         | Workflow run, daily, manual  | Renders the README badges to the `badges` branch              |
-| `cleanup_actions.yml`                | Weekly schedule, manual      | Cleans up old workflow runs and Actions caches                |
-| `codeql.yml`                         | Push, PR, weekly, manual     | CodeQL static analysis for security vulnerabilities           |
-| `contributors.yml`                   | Push to `main`, manual       | Auto-generates `CONTRIBUTORS.md`                              |
-| `copyright_year.yml`                 | Yearly (1 January), manual   | Sets the copyright year of the owner to the current year      |
-| `dependency_review.yml`              | PR, manual                   | Reviews dependency changes for known vulnerabilities          |
-| `issues.yml`                         | Issue events, manual         | Automates issue labeling and triage                           |
-| `lint_pull_request.yml`              | PR, manual                   | Runs `npm run lint` on the changed files                      |
-| `lint_repository.yml`                | Push to `main`, manual       | Runs Super Linter across the codebase                         |
-| `merge_conflicts.yml`                | Push, PR                     | Detects merge conflicts in open pull requests                 |
-| `milestone_manager.yml`              | Manual                       | Automates milestone creation and lifecycle                    |
-| `pull_request.yml`                   | PR events, reviews, manual   | Pull request automation and validation                        |
-| `release_manager.yml`                | Manual                       | Automates GitHub Releases                                     |
-| `signing_test.yml`                   | Manual                       | Tests API-based commit and tag signing                        |
-| `stale_issues_and_pull_requests.yml` | Daily schedule, manual       | Marks and closes stale issues and pull requests               |
-| `sync_labels.yml`                    | Push, manual                 | Synchronizes repository labels from `.github/labels.yml`      |
-| `unreproducible_issues.yml`          | Issue events, weekly, manual | Manages issues that cannot be reproduced                      |
-| `update_changelog.yml`               | Every 8 hours, manual        | Adds an entry to `CHANGELOG.md` for every merged pull request |
+| Workflow                               | Trigger                      | Purpose                                                       |
+| :------------------------------------- | :--------------------------- | :------------------------------------------------------------ |
+| `badges.yml`                           | Workflow run, daily, manual  | Renders the README badges to the `badges` branch              |
+| `bekende_malafide_handelspartijen.yml` | Every 8 hours, manual        | Updates the list of known fraudulent trading parties          |
+| `cleanup_actions.yml`                  | Weekly schedule, manual      | Cleans up old workflow runs and Actions caches                |
+| `codeql.yml`                           | Push, PR, weekly, manual     | CodeQL static analysis for security vulnerabilities           |
+| `contributors.yml`                     | Push to `main`, manual       | Auto-generates `CONTRIBUTORS.md`                              |
+| `copyright_year.yml`                   | Yearly (1 January), manual   | Sets the copyright year of the owner to the current year      |
+| `dependency_review.yml`                | PR, manual                   | Reviews dependency changes for known vulnerabilities          |
+| `issues.yml`                           | Issue events, manual         | Automates issue labeling and triage                           |
+| `lint_pull_request.yml`                | PR, manual                   | Runs `npm run lint` on the changed files                      |
+| `lint_repository.yml`                  | Push to `main`, manual       | Runs Super Linter across the codebase                         |
+| `manage_workflows.yml`                 | Manual                       | Switches other workflows on or off, one checkbox each         |
+| `merge_conflicts.yml`                  | Push, PR                     | Detects merge conflicts in open pull requests                 |
+| `milestone_manager.yml`                | Manual                       | Automates milestone creation and lifecycle                    |
+| `pull_request.yml`                     | PR events, reviews, manual   | Pull request automation and validation                        |
+| `release_manager.yml`                  | Manual                       | Automates GitHub Releases                                     |
+| `signing_test.yml`                     | Manual                       | Tests API-based commit and tag signing                        |
+| `stale_issues_and_pull_requests.yml`   | Daily schedule, manual       | Marks and closes stale issues and pull requests               |
+| `sync_labels.yml`                      | Push, manual                 | Synchronizes repository labels from `.github/labels.yml`      |
+| `unreproducible_issues.yml`            | Issue events, weekly, manual | Manages issues that cannot be reproduced                      |
+| `update_changelog.yml`                 | Every 8 hours, manual        | Adds an entry to `CHANGELOG.md` for every merged pull request |
+| `update_filter_version.yml`            | Daily schedule, manual       | Keeps the filter list version equal to AdGuard Home           |
 
 All workflows follow the standards documented in
 [`.github/policies/github_actions.md`](./.github/policies/github_actions.md),
@@ -348,28 +357,27 @@ Pull requests are linted with `npm run lint` (`.github/scripts/lint.sh`), which
 uses Prettier, textlint, and a merge conflict marker check with the
 configuration files below. Pushes to `main` run
 [Super Linter](https://github.com/super-linter/super-linter), configured through
-`.github/super_linter.env`. The following linters are enabled: Checkov, ENV,
-GitHub Actions (actionlint), Gitleaks, Git merge conflict markers, JSON
-(Prettier), Markdown (Prettier), Natural Language (textlint), Pre-commit,
-Renovate, and YAML (Prettier).
+`.github/super_linter.env`. The following linters are enabled: Bash, Bash Exec,
+Checkov, ENV, GitHub Actions (actionlint and zizmor), Gitleaks, Git merge
+conflict markers, JSON (Prettier), Markdown (Prettier), Natural Language
+(textlint), Pre-commit, Renovate, and YAML (Prettier).
 
 Super Linter reads its configuration files from `.github/linters/`: the rules
-for Checkov, Gitleaks, textlint, actionlint, and PowerShell. The same folder
-holds the rules for markdownlint and yamllint, which only the local pre-commit
-hooks use.
+for Checkov, Gitleaks, textlint, actionlint, zizmor, and PowerShell. The same
+folder holds the rules for markdownlint and yamllint, which only the local
+pre-commit hooks use.
 
 ### Dependency Management
 
 Dependency updates are managed by [Renovate](https://github.com/apps/renovate).
 The configuration in `.github/renovate.json` pins GitHub Actions to commit SHAs
 and npm packages to exact versions, pins container images and pre-commit hooks
-to digests or commit SHAs, opens a pull request for the newest release at once
-but waits until it is 3 days old before it can be merged, and prioritizes
-security updates. Renovate groups updates by kind, and all non-major npm updates
-arrive in one pull request, as do all non-major Docker Compose image updates.
-Nothing is automerged; a maintainer reviews every update. Pull Request
-Automation does not put the pull requests of Renovate back to draft. Renovate
-also keeps a dependency dashboard issue.
+to digests or commit SHAs, opens a pull request for the newest release that is
+at least 3 days old, and prioritizes security updates. Renovate groups updates
+by kind, and all non-major npm updates arrive in one pull request, as do all
+non-major Docker Compose image updates. Nothing is automerged; a maintainer
+reviews every update. Pull Request Automation does not put the pull requests of
+Renovate back to draft. Renovate also keeps a dependency dashboard issue.
 
 ## Policies and Standards
 

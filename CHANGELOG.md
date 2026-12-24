@@ -88,6 +88,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: sync code comments from blueprint [16cb3cf](https://github.com/homelab-alpha/adguard-home/commit/16cb3cfc8265241be5ce96b90b777c6c6cc8cdf3) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore(workflow): sync release and changelog [1598bec](https://github.com/homelab-alpha/adguard-home/commit/1598becb268e55b8f9801fd979209b1f53d08035) by [@homelab-alpha](https://github.com/homelab-alpha)
 - build(node): move dev tooling to Node.js 26 LTS [a093742](https://github.com/homelab-alpha/adguard-home/commit/a093742cf10f58c07bb171f832ce6b214558a4e2) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: sync documentation with the code [d39ac76](https://github.com/homelab-alpha/adguard-home/commit/d39ac760b3733203dde0db9b1a851ff85b39a368) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -108,6 +109,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(renovate): label all updates in a group [3961098](https://github.com/homelab-alpha/adguard-home/commit/3961098d9290bdf5047d039468c7901f2863cb51) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(deps): sync the lockfile with glob 15 [19fe7fc](https://github.com/homelab-alpha/adguard-home/commit/19fe7fcd905551cb619498287a01b6efa5874900) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): prevent broken npm lockfiles [d4872c3](https://github.com/homelab-alpha/adguard-home/commit/d4872c3e812319d312efe6d030234b5ed91e8e7e) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix: correct filter rules and workflow settings [47706d3](https://github.com/homelab-alpha/adguard-home/commit/47706d3791bb3e4cd9f65f58413f8eb833b0fdee) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

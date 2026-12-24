@@ -49,13 +49,17 @@ the other linters. For one file, `npx prettier --write <file>` uses the same
 ## Repository specifics
 
 - The filter lists are in `filters/`. Every list starts with a header:
-  `! Title:`, `! Description:`, `! Homepage:`, `! License:`, and
-  `! Last modified:`. The license URL points to `LICENSE`.
+  `! Title:`, `! Description:`, `! Homepage:`, `! License:`, `! Last modified:`,
+  and `! Version:`. The license URL points to `LICENSE`.
 - The workflow `bekende_malafide_handelspartijen.yml` updates
   `filters/bekende_malafide_handelspartijen.txt` on a schedule: it merges the
   source data, sorts and deduplicates the file, updates `! Last modified`, and
   opens a pull request. Manual entries use the same rule format and the workflow
-  keeps the file sorted.
+  keeps the file sorted. It keeps only comments and lines that start with `*`,
+  or with `||` and a digit or a lowercase letter; it removes every other line.
+- The workflow `update_filter_version.yml` keeps `! Version:` in every list
+  equal to the latest release of AdGuard Home and opens a pull request. Do not
+  change that line by hand.
 - Domain rules use the AdGuard format, for example `||example.com^`.
 
 ## Repository conventions

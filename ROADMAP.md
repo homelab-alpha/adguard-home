@@ -27,8 +27,8 @@ shift or new milestones are defined.
 
 ## Project Vision
 
-**adguard-home**: Custom filters and configuration for AdGuard Home to block ads
-and trackers.
+**adguard-home**: Filter lists for AdGuard Home to block ads, trackers,
+phishing, and fraudulent websites.
 
 ## Current Status
 

@@ -110,6 +110,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(deps): sync the lockfile with glob 15 [19fe7fc](https://github.com/homelab-alpha/adguard-home/commit/19fe7fcd905551cb619498287a01b6efa5874900) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): prevent broken npm lockfiles [d4872c3](https://github.com/homelab-alpha/adguard-home/commit/d4872c3e812319d312efe6d030234b5ed91e8e7e) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix: correct filter rules and workflow settings [47706d3](https://github.com/homelab-alpha/adguard-home/commit/47706d3791bb3e4cd9f65f58413f8eb833b0fdee) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): keep PRs open, check dev branches [a6147d8](https://github.com/homelab-alpha/adguard-home/commit/a6147d8f081fa6221dc8cf04df8c440ce6197434) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): repair workflows and docs [5557e3f](https://github.com/homelab-alpha/adguard-home/commit/5557e3f49b1042e30fa2ef3a4679edfd56e21abb) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

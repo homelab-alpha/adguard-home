@@ -89,6 +89,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(workflow): sync release and changelog [1598bec](https://github.com/homelab-alpha/adguard-home/commit/1598becb268e55b8f9801fd979209b1f53d08035) by [@homelab-alpha](https://github.com/homelab-alpha)
 - build(node): move dev tooling to Node.js 26 LTS [a093742](https://github.com/homelab-alpha/adguard-home/commit/a093742cf10f58c07bb171f832ce6b214558a4e2) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs: sync documentation with the code [d39ac76](https://github.com/homelab-alpha/adguard-home/commit/d39ac760b3733203dde0db9b1a851ff85b39a368) by [@homelab-alpha](https://github.com/homelab-alpha)
+- ci(workflows): pass filter status through env [718c334](https://github.com/homelab-alpha/adguard-home/commit/718c3344c02d7b6ab9f6625bbfefd17a2c347bda) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct outdated documentation [8fea925](https://github.com/homelab-alpha/adguard-home/commit/8fea925a9d7f9dfa6dd27b04ae398681605e36bb) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct the remaining references [7d5acb1](https://github.com/homelab-alpha/adguard-home/commit/7d5acb1750beef1f9043882d2c7377ac269d3e83) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -112,6 +115,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix: correct filter rules and workflow settings [47706d3](https://github.com/homelab-alpha/adguard-home/commit/47706d3791bb3e4cd9f65f58413f8eb833b0fdee) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): keep PRs open, check dev branches [a6147d8](https://github.com/homelab-alpha/adguard-home/commit/a6147d8f081fa6221dc8cf04df8c440ce6197434) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): repair workflows and docs [5557e3f](https://github.com/homelab-alpha/adguard-home/commit/5557e3f49b1042e30fa2ef3a4679edfd56e21abb) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): support pull requests from forks [0d11dd5](https://github.com/homelab-alpha/adguard-home/commit/0d11dd53f86eff75dc963d37ee13e0ea7167e4f3) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

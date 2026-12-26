@@ -359,6 +359,8 @@ jobs:
       - name: 📊 Generate job summary
         if: always()
         env:
+          OVERALL_STATUS: ${{ job.status == 'success' && '✅ Success' || '❌ Failed' }}
+          PROCESS_STATUS: ${{ steps.process.outcome == 'success' && '✅ Success' || '❌ Failed' }}
           EXTRACT_COUNT: ${{ steps.extract.outputs.count || 0 }}
           PROCESS_ADDED: ${{ steps.process.outputs.added || 0 }}
           PROCESS_TOTAL: ${{ steps.process.outputs.total || 0 }}
@@ -367,8 +369,6 @@ jobs:
         run: |
           echo "::group::📊 Generating Summary Report"
 
-          OVERALL_STATUS="${{ job.status == 'success' && '✅ Success' || '❌ Failed' }}"
-          PROCESS_STATUS="${{ steps.process.outcome == 'success' && '✅ Success' || '❌ Failed' }}"
           PUBLISH_RESULT="$PUBLISH_OUTPUT"
 
           cat <<EOF >>"$GITHUB_STEP_SUMMARY"

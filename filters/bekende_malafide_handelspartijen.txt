@@ -3,7 +3,7 @@
 ! Description: Filter consisting of a list of trading parties (sellers and traders) known to the Dutch National Police to be fraudulent.
 ! Homepage: https://github.com/homelab-alpha/adguard-home
 ! License: https://github.com/homelab-alpha/adguard-home/blob/main/LICENSE
-! Last modified: 2026-12-24T16:14:44+01:00
+! Last modified: 2026-12-28T19:19:18+01:00
 !
 ! Compiled by @homelab-alpha/adguard-home
 !
@@ -414,6 +414,7 @@
 ||bootsie.nl^
 ||bordspellenverkoop.com^
 ||bordspelwereld.com^
+||borduurplek.com^
 ||boricello.com^
 ||boridashop.de^
 ||bosmartnight.nl^
@@ -507,6 +508,7 @@
 ||carharttwipretailstore.com^
 ||carla-store.com^
 ||carola-amsterdam.com^
+||carolinasboutique.com^
 ||carplaypremium.nl^
 ||cartelbrands.nl^
 ||cartzy.nl^
@@ -663,6 +665,7 @@
 ||dealzwebsearch.com^
 ||debijenkorf-outlet.com^
 ||debijenkorfsale.com^
+||debijenkorf-sale.nl^
 ||deblendverkoop.com^
 ||debruijnamsterdam.nl^
 ||debruijntweewielers.com^
@@ -1283,6 +1286,7 @@
 ||handelen-live.nl^
 ||handschoenennleverlasta.net^
 ||handymart.nl^
+||handyswap.com^
 ||handy-tool.nl^
 ||hangstoelennederland.nl^
 ||hannahhaarlem.shop^
@@ -3450,6 +3454,7 @@
 ||wholesalersfactory.com^
 ||wieland-fashion.nl^
 ||wihary.nl^
+||wijnportaal.com^
 ||wijnrekkenmuur.nl^
 ||wildivo.com^
 ||wildlingshoes-nederland.com^

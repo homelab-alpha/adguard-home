@@ -116,6 +116,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(workflows): keep PRs open, check dev branches [a6147d8](https://github.com/homelab-alpha/adguard-home/commit/a6147d8f081fa6221dc8cf04df8c440ce6197434) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): repair workflows and docs [5557e3f](https://github.com/homelab-alpha/adguard-home/commit/5557e3f49b1042e30fa2ef3a4679edfd56e21abb) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): support pull requests from forks [0d11dd5](https://github.com/homelab-alpha/adguard-home/commit/0d11dd53f86eff75dc963d37ee13e0ea7167e4f3) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(deps): update js-yaml and Renovate config [fbe8568](https://github.com/homelab-alpha/adguard-home/commit/fbe856855acd049d3e8ed8333ffb358a6897ea07) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
